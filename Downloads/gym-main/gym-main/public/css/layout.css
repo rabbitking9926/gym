@@ -1,0 +1,24 @@
+/* Khung trang: thanh điều hướng, vùng nội dung, chân trang */
+/* ===== 3. THANH ĐIỀU HƯỚNG ===== */
+header{position:sticky;top:0;z-index:20;background:#fff;border-bottom:1px solid var(--bd)}
+nav{max-width:var(--wrap);margin:auto;padding:0 1rem;min-height:var(--hd);display:flex;align-items:center;gap:1rem}
+nav .brand{display:flex;align-items:center;gap:.6rem;margin-right:auto;text-decoration:none;color:var(--pri);font-weight:900;font-size:1.25rem;text-transform:uppercase}
+.logo{height:44px;width:auto}
+nav .links{display:flex;align-items:center;gap:.25rem;flex-wrap:wrap}
+nav .links a,nav .links button{padding:.55rem .8rem;border:0;border-radius:8px;background:none;color:var(--tx);font:inherit;font-size:.82rem;font-weight:700;letter-spacing:.05em;text-transform:uppercase;text-decoration:none;cursor:pointer}
+nav .links a:hover,nav .links button:hover{background:var(--soft);color:var(--pri)}
+nav .links a.on{color:var(--pri);box-shadow:inset 0 -3px 0 var(--pri);border-radius:8px 8px 0 0}
+nav .links a.cta{background:var(--pri);color:var(--on)}
+nav .links a.cta:hover{background:var(--pri-d)}
+nav .links button{border:2px solid var(--pri);color:var(--pri)}
+
+/* ===== Vùng nội dung ===== */
+main{max-width:var(--wrap);margin:1.5rem auto 0;padding:0 1rem}
+
+/* ===== 8. CHÂN TRANG ===== */
+footer{margin-top:var(--sec);background:var(--soft);border-top:1px solid var(--bd)}
+.foot{max-width:var(--wrap);margin:auto;padding:2rem 1rem;display:grid;grid-template-columns:2fr 1fr 1fr;gap:2rem}
+.foot h3{font-size:.9rem;text-transform:uppercase;letter-spacing:.06em}
+.foot p{margin:0;line-height:1.9}
+.foot a{text-decoration:none;font-weight:600}
+.copy{padding:1rem;text-align:center;border-top:1px solid var(--bd)}

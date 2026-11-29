@@ -1,0 +1,12 @@
+/* Máy tính bảng và điện thoại */
+/* ===== 9. MÁY TÍNH BẢNG & ĐIỆN THOẠI ===== */
+@media (max-width:900px){
+  nav{flex-wrap:wrap;padding:.5rem 1rem}
+  nav .links{order:3;width:100%;flex-wrap:nowrap;overflow-x:auto;padding-bottom:.4rem}
+  nav .links a,nav .links button{white-space:nowrap}
+  .about,.foot{grid-template-columns:1fr}
+}
+@media (max-width:640px){
+  .row,.cols3{grid-template-columns:1fr}
+  .hero::after{background:rgba(255,255,255,.88)}
+}
